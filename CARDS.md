@@ -11,6 +11,8 @@ Each card is one Markdown file, `cards/<id>.md`, in two layers:
    licence.
 2. **Reasoning (Markdown body).** The argument, 1,200–3,000 words, citing figures as `[F3]` and
    sources as `[S7]`. Numbers live in the frontmatter; the body doesn't restate tables of them.
+   A card may add an optional `## Technical appendix` after the body (about 1,500 words at most)
+   for specifications and procedures the argument does not need to stand.
 
 ## Frontmatter
 
@@ -52,10 +54,29 @@ Eight sections, in this order and with these headings: `## Problem`, `## Mechani
 `## Why it might fail`, `## Open questions`.
 
 - The claim is not restated in the body. The body opens with the problem.
+- The 1,200–3,000 words count the eight sections only; an appendix is counted apart.
 - Every `[Fn]` and `[Sn]` exists in the frontmatter, and every source is cited somewhere.
 - Every number that matters to the conclusion is a figure.
 - No slogans, poster lines, bold-italic ledes or stacked restatements of the claim. Cards have
   no images; images belong in the blog post.
+
+### Optional technical appendix
+
+A card may end with one `## Technical appendix`. It holds technical detail that would crowd the
+story: specifications, limits, schedules and procedures that a builder or reviewer needs and a
+general reader does not.
+
+- It comes after `## Open questions` (the last of the eight sections) and before any Sources
+  list. In card@2 the source register is in the frontmatter, so the appendix is the last
+  section of the file. `###` subsections are allowed.
+- Length: about 1,500 words. The validator warns above 1,500 and errors above 1,600. These
+  words do not count toward the body's 3,000.
+- The body keeps a one-line plain summary of anything moved to the appendix, with a pointer to
+  it ("details in the Technical appendix"). The body must stand without the appendix: nothing
+  the argument depends on moves out, and the appendix is not a way to avoid trimming.
+- The same rules apply as in the body: the claim is not restated, every number that matters is
+  a figure (`[Fn]`) typed with an evidence label, every `[Fn]` and `[Sn]` exists in the
+  frontmatter, and every figure and source is cited somewhere in the body or the appendix.
 
 ## Status and tests
 
